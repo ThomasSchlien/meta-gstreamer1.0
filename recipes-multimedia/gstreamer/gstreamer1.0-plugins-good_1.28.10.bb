@@ -6,7 +6,7 @@ BUGTRACKER = "https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/-/issues
 
 SRC_URI = "https://gstreamer.freedesktop.org/src/gst-plugins-good/gst-plugins-good-${PV}.tar.xz"
 
-SRC_URI[sha256sum] = "e518cd97483706a252e95e60312a22d23dec6f5e7673af6f5bde719c3a9ca7f4"
+SRC_URI[sha256sum] = "1d5b4eadb355abebc73007431040802697331f50800b301369dcdbe1435ecd80"
 
 S = "${UNPACKDIR}/gst-plugins-good-${PV}"
 

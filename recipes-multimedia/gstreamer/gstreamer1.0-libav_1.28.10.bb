@@ -12,7 +12,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=69333daa044cb77e486cc36129f7a770 \
                     "
 
 SRC_URI = "https://gstreamer.freedesktop.org/src/gst-libav/gst-libav-${PV}.tar.xz"
-SRC_URI[sha256sum] = "4b3df21fa70972a80891d2298cf32c14a62c3db4483d545c7ac018230399186b"
+SRC_URI[sha256sum] = "0a1988dff6fee52a238544187c58a843091d054b2c93bcb559cb505153930153"
 
 S = "${UNPACKDIR}/gst-libav-${PV}"
 

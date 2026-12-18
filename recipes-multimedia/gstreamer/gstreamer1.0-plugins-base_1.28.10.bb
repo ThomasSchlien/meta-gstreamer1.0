@@ -11,7 +11,7 @@ SRC_URI = "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-ba
            file://0003-viv-fb-Make-sure-config.h-is-included.patch \
            file://0002-ssaparse-enhance-SSA-text-lines-parsing.patch \
            "
-SRC_URI[sha256sum] = "c1fda668b520e6aef763c0eb962c032c9fe52bce322e8b00c69b4e9e847bddc1"
+SRC_URI[sha256sum] = "b8794b37bf24ab961444a32e4584d80718ef46f6172b5894a1cff472703520ab"
 
 S = "${UNPACKDIR}/gst-plugins-base-${PV}"
 
